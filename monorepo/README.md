@@ -233,3 +233,7 @@ All scripts run from the root unless noted.
 | `pnpm --filter web dev` | Start frontend only |
 | `pnpm --filter api dev` | Start API only |
 | `pnpm --filter <name> add <pkg>` | Add a package to a specific app |
+
+## UI
+
+![image alt](https://github.com/DanielBizualem/Task-Manager/blob/f2a7082851a172367e6e93685f7bef8c8415ba63/monorepo/task_manager.png)
